@@ -1,0 +1,6 @@
+jupyter
+matplotlib
+numpy
+pandas
+# The saved models were made with this version.
+scikit-learn==1.7.2
